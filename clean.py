@@ -26,6 +26,7 @@ def main():
 
     # Step 4: Save cleaned data
     merged.to_csv(args.output, index=False)
+    print("Output shape:", merged.shape)
 
 if __name__ == "__main__":
     main()
